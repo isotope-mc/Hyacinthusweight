@@ -71,6 +71,8 @@ testing {
 
             targets.configureEach {
                 testTask {
+                    jvmArgs("-XX:+EnableDynamicAgentLoading")
+
                     testLogging {
                         events(TestLogEvent.FAILED)
                         exceptionFormat = TestExceptionFormat.FULL
