@@ -66,6 +66,7 @@ abstract class PaperweightPatcher : Plugin<Project> {
             }
 
             val applyUpstream = tasks.register<RunNestedBuild>("applyUpstream") {
+                dependsOn(checkoutTask)
                 projectDir.set(checkoutTask.flatMap { it.outputDir })
                 tasks.add("applyForDownstream")
             }
