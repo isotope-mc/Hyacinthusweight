@@ -98,8 +98,6 @@ val shadowJar by tasks.existing(ShadowJar::class) {
     }
 }
 
-val isSnapshot = project.version.toString().endsWith("-SNAPSHOT")
-
 publishing {
     repositories {
             val url = if (isSnapshot) {
