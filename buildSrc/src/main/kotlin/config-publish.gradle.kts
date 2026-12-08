@@ -54,8 +54,8 @@ val sourcesJar by tasks.existing(AbstractArchiveTask::class) {
 }
 
 gradlePlugin {
-    website.set("https://github.com/LuminolMC/hyacinthusweight")
-    vcsUrl.set("https://github.com/LuminolMC/hyacinthusweight")
+    website.set("https://github.com/isotope-mc/Hyacinthusweight")
+    vcsUrl.set("https://github.com/isotope-mc/Hyacinthusweight")
 }
 
 val shadowJar by tasks.existing(ShadowJar::class) {
@@ -127,11 +127,11 @@ publishing {
 }
 
 fun MavenPom.pomConfig() {
-    val repoPath = "LuminolMC/hyacinthusweight"
+    val repoPath = "isotope-mc/Hyacinthusweight"
     val repoUrl = "https://github.com/$repoPath"
 
     name.set("hyacinthusweight")
-    description.set("Gradle plugin for the LuminolMC project")
+    description.set("Gradle plugin for the isotope project")
     url.set(repoUrl)
     inceptionYear.set("2020")
 
