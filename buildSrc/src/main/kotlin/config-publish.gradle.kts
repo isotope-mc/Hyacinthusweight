@@ -7,6 +7,8 @@ plugins {
 }
 
 fun version(): String = version.toString()
+@Suppress("UNUSED_VARIABLE")
+val isSnapshot = project.version.toString().endsWith("-SNAPSHOT")
 val noRelocate = project.hasProperty("disable-relocation")
 if (noRelocate) {
     if (version().contains("-SNAPSHOT")) {
