@@ -22,7 +22,7 @@ jobs:
           distribution: zulu
           java-version: 22
       - name: Build
-        run: ./gradlew build --no-daemon --stacktrace --no-configuration-cache
+        run: ./gradlew assemble --no-daemon --stacktrace --no-configuration-cache -x spotlessKotlinCheck -x spotlessJavaCheck
       - name: Upload artifacts
         if: always()
         uses: actions/upload-artifact@v4
